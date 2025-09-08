@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration</title>
+  <link href="register.css" rel="stylesheet" />
+</head>
+<body>
+  <h1>DevOps Lab</h1>
+  <h2>Student Registration Form</h2>
+
+  <form>
+    <table border="5" align="center" cellspacing="10" cellpadding="10">
+      <tr>
+        <td>Name</td>
+        <td><input type="text" name="name" required></td>
+      </tr>
+
+      <tr>
+        <td>Contact Number</td>
+        <td><input type="text" name="contact" required></td>
+      </tr>
+
+      <tr>
+        <td>Gender</td>
+        <td>
+          <input type="radio" name="gender" value="male"> Male
+          <input type="radio" name="gender" value="female"> Female
+        </td>
+      </tr>
+
+      <tr>
+        <td>Address</td>
+        <td><textarea rows="5" cols="15" name="address"></textarea></td>
+      </tr>
+
+      <tr>
+        <td>Hobbies</td>
+        <td>
+          <input type="checkbox" name="hobby" value="singing"> Singing
+          <input type="checkbox" name="hobby" value="travelling"> Travelling
+          <input type="checkbox" name="hobby" value="reading"> Reading Novels
+        </td>
+      </tr>
+
+      <tr>
+        <td>Skillset</td>
+        <td>
+          <input type="checkbox" name="skill" value="c"> C
+          <input type="checkbox" name="skill" value="python"> Python
+          <input type="checkbox" name="skill" value="java"> Java
+        </td>
+      </tr>
+
+      <tr>
+        <td>Highest Qualification</td>
+        <td>
+          <select name="qualification">
+            <option value="">--SELECT--</option>
+            <option value="phd">Ph.D</option>
+            <option value="mtech">M.E/M.Tech</option>
+            <option value="btech">B.E/B.Tech</option>
+            <option value="diploma">Diploma</option>
+            <option value="inter">Inter</option>
+            <option value="ssc">SSC</option>
+          </select>
+        </td>
+      </tr>
+
+      <tr>
+        <td>District</td>
+        <td>
+          <select name="district">
+            <option value="">--SELECT--</option>
+            <option value="adilabad">Adilabad</option>
+            <option value="zaheerabad">Zaheerabad</option>
+          </select>
+        </td>
+      </tr>
+
+      <tr>
+        <td><input type="submit" value="Register"></td>
+        <td><input type="reset" value="Clear"></td>
+      </tr>
+    </table>
+  </form>
+</body>
+</html>
+
